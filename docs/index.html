@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design guides</title>
+<meta name="description" content="Two portable design guides: general rules for any app with screens, cards and controls, and a model for a calm, automatic Home Assistant dashboard.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="7" class="f-acc"/><g class="f-accink"><rect x="8" y="8" width="7" height="7" rx="1.5"/><rect x="17" y="8" width="7" height="7" rx="1.5"/><rect x="8" y="17" width="16" height="7" rx="1.5"/></g></svg>Design guides</a>
+  <nav><a href="gui-design-guide.html">GUI guide</a><a href="ha-dashboard-design-guide.html">Dashboard guide</a><a href="https://github.com/jdrummernash1/design-guides">GitHub</a></nav>
+</div></header>
+
+<main class="wrap">
+<section class="hero">
+  <div>
+    <div class="kick">Rules, not one product</div>
+    <h1>Screens that show what matters now, and get out of the way.</h1>
+    <p class="lead">Two portable design guides, written as principles. Each rule says what to build, why it matters and how to check it.</p>
+    <div class="cta"><a class="btn pri" href="gui-design-guide.html">Read the GUI guide</a><a class="btn" href="ha-dashboard-design-guide.html">Read the dashboard guide</a></div>
+  </div>
+  <svg class="art" viewBox="0 0 420 320" role="img" aria-label="A layout grid: cards of a few standard widths packed with equal gaps, the most urgent card first">
+    <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" class="s-rule" stroke-width="1"/></pattern></defs>
+    <rect x="10" y="10" width="400" height="300" rx="18" fill="url(#g)" class="s-rule" stroke-width="2"/>
+    <!-- columns guides -->
+    <g class="s-acc" stroke-width="1.5" stroke-dasharray="4 5"><path d="M30 24v272M150 24v272M270 24v272M390 24v272"/></g>
+    <!-- packed cards, equal 16px gaps -->
+    <rect x="30" y="30" width="240" height="70" rx="12" class="f-acc"/>
+    <rect x="46" y="48" width="120" height="12" rx="6" class="f-accink"/><rect x="46" y="70" width="80" height="9" rx="4.5" class="f-accink" opacity=".8"/>
+    <rect x="286" y="30" width="104" height="120" rx="12" class="f-card s-ink" stroke-width="2.5"/>
+    <rect x="30" y="116" width="112" height="90" rx="12" class="f-card s-ink" stroke-width="2.5"/>
+    <rect x="158" y="116" width="112" height="90" rx="12" class="f-card s-ink" stroke-width="2.5"/>
+    <rect x="286" y="166" width="104" height="124" rx="12" class="f-card s-ink" stroke-width="2.5"/>
+    <rect x="30" y="222" width="240" height="68" rx="12" class="f-soft s-ink" stroke-width="2.5"/>
+    <g class="f-ink"><rect x="44" y="132" width="60" height="9" rx="4.5"/><rect x="172" y="132" width="70" height="9" rx="4.5"/><rect x="300" y="46" width="56" height="9" rx="4.5"/><rect x="300" y="182" width="62" height="9" rx="4.5"/><rect x="44" y="238" width="100" height="9" rx="4.5"/></g>
+    <!-- gap markers -->
+    <g class="s-acc" stroke-width="2"><path d="M86 101v14M80 101h12M80 115h12"/><path d="M271 160h14M271 154v12M285 154v12"/></g>
+  </svg>
+</section>
+
+<h2>The two guides</h2>
+<div class="grid">
+  <a class="card" href="gui-design-guide.html" style="text-decoration:none;color:inherit">
+    <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="6" width="40" height="36" rx="6" fill="none" class="s-ink" stroke-width="3"/><rect x="10" y="13" width="13" height="10" rx="2" class="f-acc"/><rect x="26" y="13" width="12" height="22" rx="2" fill="none" class="s-ink" stroke-width="2.5"/><rect x="10" y="26" width="13" height="9" rx="2" fill="none" class="s-ink" stroke-width="2.5"/></svg>
+    <h3>GUI design guide</h3>
+    <p>For any app with screens, cards, lists and controls: layout and packing, calm motion, 48 px controls, type, contrast and themes, phones and tablets, notices, setup, privacy, and the checks to run before every release.</p>
+  </a>
+  <a class="card" href="ha-dashboard-design-guide.html" style="text-decoration:none;color:inherit">
+    <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22L24 7l18 15" fill="none" class="s-ink" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 20v20h28V20" fill="none" class="s-ink" stroke-width="3" stroke-linejoin="round"/><rect x="16" y="25" width="16" height="10" rx="2" class="f-acc"/></svg>
+    <h3>Home Assistant dashboard guide</h3>
+    <p>A model for a rich, automatic dashboard inside Home Assistant: cards that appear when something needs attention, pages, phones, TVs and cars, cameras, children and guests, setup, updates and recovery.</p>
+  </a>
+</div>
+
+<h2>Seven principles</h2>
+<figure>
+  <svg viewBox="0 0 900 120" role="img" aria-label="Seven principles in a row: what matters now, one canvas, data is sacred, calm, readable from afar, generic, explains itself">
+    <g stroke-width="2.5">
+      <circle cx="64" cy="48" r="30" class="f-acc"/>
+      <circle cx="192" cy="48" r="30" class="f-card s-ink"/><circle cx="320" cy="48" r="30" class="f-card s-ink"/><circle cx="448" cy="48" r="30" class="f-card s-ink"/>
+      <circle cx="576" cy="48" r="30" class="f-card s-ink"/><circle cx="704" cy="48" r="30" class="f-card s-ink"/><circle cx="832" cy="48" r="30" class="f-card s-ink"/>
+    </g>
+    <g font-weight="800" font-size="20" text-anchor="middle"><text x="64" y="55" class="f-accink">1</text><text x="192" y="55" class="f-ink">2</text><text x="320" y="55" class="f-ink">3</text><text x="448" y="55" class="f-ink">4</text><text x="576" y="55" class="f-ink">5</text><text x="704" y="55" class="f-ink">6</text><text x="832" y="55" class="f-ink">7</text></g>
+    <g font-size="14" text-anchor="middle" class="f-muted"><text x="64" y="104">What matters now</text><text x="192" y="104">One canvas</text><text x="320" y="104">Data is sacred</text><text x="448" y="104">Calm by default</text><text x="576" y="104">Readable from afar</text><text x="704" y="104">Generic</text><text x="832" y="104">Explains itself</text></g>
+  </svg>
+</figure>
+<p>The guides grew out of building a busy, always-on Home Assistant dashboard for wall tablets, phones and TVs. They are generic: a household or a product fills in its own names, places and devices as data. For checks you can run today, see the <a href="https://jdrummernash1.github.io/ui-quality-checks/">UI quality checks</a>.</p>
+
+<div class="coffee">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><path class="s-ink" d="M14 26h30v14a12 12 0 0 1-12 12h-6a12 12 0 0 1-12-12z" fill="none" stroke-width="3.5"/><path class="s-ink" d="M44 30h4a6 6 0 0 1 0 12h-4" fill="none" stroke-width="3.5"/><path class="s-acc" d="M22 10c-3 4 3 6 0 10M30 8c-3 4 3 6 0 10M38 10c-3 4 3 6 0 10" fill="none" stroke-width="3" stroke-linecap="round"/><path class="s-ink" d="M10 58h40" stroke-width="3.5" stroke-linecap="round"/></svg>
+  <p>If these guides helped you build something calmer, you can buy me a coffee.</p>
+  <a class="btn pri" href="https://buymeacoffee.com/jdrummernash1" rel="noopener">Buy me a coffee</a>
+</div>
+</main>
+<footer><div class="wrap">MIT licence. Part of the Nashboard project. Also see the <a href="https://jdrummernash1.github.io/ui-quality-checks/">UI quality checks</a> and <a href="https://jdrummernash1.github.io/autopilot/">autopilot</a>.</div></footer>
+</body>
+</html>
